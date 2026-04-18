@@ -1,0 +1,83 @@
+body {
+    background-color: hsl(48, 95%, 75%); 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    text-align: center;
+    color: #4a3f35;
+}
+
+header {
+    padding: 50px;
+    background-color: #f1ede1;
+    border-bottom: 2px solid #d4cdc3;
+}
+
+#vrijeme {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #7d8471;
+}
+
+.galerija {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.foto-kartica {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.galerija img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.galerija img:hover {
+    transform: scale(1.05);
+}
+
+.gumb-info {
+    background-color: #8da192; 
+    border: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-weight: 600;
+    color: #ffffff;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.gumb-info:hover {
+    background-color: #7a8c7e;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.info {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+}
+
+.kartica {
+    background: #ffffff;
+    padding: 25px;
+    width: 22%;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
+    border: 1px solid #eeebe3;
+}
+
+.kartica h3 {
+    color: #6b5e51;
+}
